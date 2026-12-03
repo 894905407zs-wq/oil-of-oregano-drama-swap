@@ -1,0 +1,12 @@
+{
+  "name": "电视剧-resilia牛至油换NutriSecret牛至油",
+  "displayName": "电视剧-resilia牛至油换NutriSecret牛至油",
+  "version": "1.1.0",
+  "description": "电视剧-resilia牛至油换NutriSecret牛至油（原 Oil of Oregano-drama-swap）：将竞品牛至油/黑种草籽油竖屏戏剧短视频广告（如 Resilia）换成 NutriSecret® Oil of Oregano（4合1软胶囊，300 Softgels，8,500 mg Equivalent）成片，全链路统一 100x-seedance-2.0（720P / 9:16）原视频参考生（禁用 minimax-h3 与人物卡兜底），原音轨保真与改词局部嫁接，像素级原样补改词字幕与同步对比看板。",
+  "suggestedPrompts": [
+    "使用 电视剧-resilia牛至油换NutriSecret牛至油 将这条 Resilia 戏剧广告换成 NutriSecret 成片",
+    "先用原声视听分析这条牛至油戏剧广告的品牌、成分、剂量与画面替换节点",
+    "检查当前 电视剧-resilia牛至油换NutriSecret牛至油 任务进度并继续下一步"
+  ],
+  "repository": "https://github.com/894905407zs-wq/oil-of-oregano-drama-swap"
+}

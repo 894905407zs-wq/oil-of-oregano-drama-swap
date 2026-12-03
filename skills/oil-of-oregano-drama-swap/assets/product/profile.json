@@ -1,0 +1,193 @@
+{
+  "name": "NutriSecret Oil of Oregano",
+  "product_id": "nutrisecret-oil-of-oregano",
+  "default_language": "match original spoken language",
+  "packaging": "Compact stand-up resealable pouch with deep olive-green side panels and a curved off-white center front panel (deep olive-green back with white Supplement Facts panel), containing 300 translucent golden-amber oval softgels (150 servings, 2 softgels daily).",
+  "use": "Pouch shown sealed or unzipped at the top, held in hand, placed on a bench/counter/sink, pulled from a gym bag or shipping box, or tilted to pour 2 translucent golden-amber oval softgels into the palm. Consumption matches standard 2 softgels daily with water; pure softgel swallowing shots without competitor packaging are preserved untouched.",
+  "ingredients": "See facts.ingredients_printed_front and facts.ingredients_all_legal. 4-in-1 botanical formula per 2-softgel serving: Oil of Oregano 300 mg (20:1 extract, min 165 mg Carvacrol), Black Seed Oil 200 mg (min 2% Thymoquinone), Olive Leaf Extract 250 mg (10:1 extract, min 2% Oleuropein), Ginger Extract 200 mg (10:1 extract, min 5% Total Gingerols), equivalent to 8,500 mg dried botanicals. Per user ruling, 'Ethiopian black seed oil' is preserved as-is.",
+  "marketing_anchors": "Preserve original storytelling, lymphatic/gut/immune explanations, 'Ethiopian black seed oil', course lengths (e.g. 6 weeks / 30 days), discounts ('70% OFF'), money-back guarantee ('30-DAY MONEY-BACK GUARANTEE'), and CTA stickers ('LINK BELOW') during minimal conflict rewriting.",
+  "dimensions_for_internal_reasoning_only_cm": {
+    "pouch": [
+      13,
+      5,
+      17.5
+    ],
+    "softgel": [
+      1.6,
+      0.9,
+      0.9
+    ]
+  },
+  "positive_relative_scale_prompt": "A compact, slightly small upright stand-up resealable pouch with deep olive-green borders and a curved off-white center panel: its overall height is noticeably shorter than an adult's full face (roughly from hairline to upper lip/mouth level, about the length of an open adult hand from wrist crease to middle fingertip) and its width is slightly narrower than an adult's cheek-to-cheek face width (about four-fifths of face width, slightly wider than an adult palm). Inside are small translucent golden-amber oval softgels.",
+  "appearance_authority": {
+    "pouch_views": "assets/product/pouch-views.jpg",
+    "pouch_scale": "assets/product/pouch-scale.jpg",
+    "softgels_handheld": "assets/product/softgels-handheld.jpg",
+    "phone_page": "assets/product/landing-page-phone.jpg",
+    "supplement_facts": "assets/product/supplement-facts.jpg",
+    "note": "Five registered model references: pouch_views (clean no-hand front+back side-by-side studio pouch), pouch_scale (real hands holding front+back pouch on flat grey backdrop for hand-to-pouch proportion and matte pouch texture), softgels_handheld (2 golden-amber oval softgels resting on an adult palm), phone_page (NutriSecret Shop mobile landing page), supplement_facts (close-up Supplement Facts panel)."
+  },
+  "asset_manifest": [
+    {
+      "file": "assets/product/pouch-views.jpg",
+      "sha256": "13ffe90b2a5043cfbedd4ced126edd0989ee99ecce37429b60ac7990d93ec7f8",
+      "role": "active_product_reference",
+      "view": "pouch_views",
+      "model_input_allowed": true,
+      "has_alpha_channel": false,
+      "pixel_size": [
+        1448,
+        1086
+      ],
+      "approval_status": "fixed_by_user",
+      "source_note": "No-hand studio front (left) + back (right) composite of NutriSecret Oil of Oregano 300 Softgels pouch (牛至油无手图.png) for clean unobstructed front/back typography and graphics."
+    },
+    {
+      "file": "assets/product/pouch-scale.jpg",
+      "sha256": "409a205626ce0bca50e0b7215a9f5b93764ccb0434c6b27421b630b26e56c5dc",
+      "role": "active_product_reference",
+      "view": "pouch_scale",
+      "model_input_allowed": true,
+      "has_alpha_channel": false,
+      "pixel_size": [
+        1448,
+        1086
+      ],
+      "approval_status": "fixed_by_user",
+      "source_note": "Real-hand front (left) + back (right) scale photo on flat light-grey backdrop (牛至油软胶囊手持正反面展示.png), locking compact hand-to-pouch scale, matte film texture, and grip shadows."
+    },
+    {
+      "file": "assets/product/softgels-handheld.jpg",
+      "sha256": "27c3335e1d203973071029b255157cde14f0234974edd2e3eaa53e1dac596589",
+      "role": "active_product_reference",
+      "view": "softgels_handheld",
+      "model_input_allowed": true,
+      "has_alpha_channel": false,
+      "pixel_size": [
+        941,
+        1672
+      ],
+      "approval_status": "fixed_by_user",
+      "source_note": "Two translucent golden-amber oval softgels resting on an open adult palm on grey studio backdrop (掌心里的两枚琥珀软胶囊.png)."
+    },
+    {
+      "file": "assets/product/landing-page-phone.jpg",
+      "sha256": "fe18ce0def4d961d3a076eef7a03f9214c11f25460d6b0eb70cd8f7987969f94",
+      "role": "active_product_reference",
+      "view": "phone_page",
+      "model_input_allowed": true,
+      "has_alpha_channel": false,
+      "pixel_size": [
+        853,
+        1844
+      ],
+      "approval_status": "fixed_by_user",
+      "source_note": "NutriSecret Shop mobile shopping page (牛至油落地页.png)."
+    },
+    {
+      "file": "assets/product/supplement-facts.jpg",
+      "sha256": "310fef856f815e696b8de1744506713590aeb6b1742ed8336e360cb03f3829d2",
+      "role": "active_product_reference",
+      "view": "supplement_facts",
+      "model_input_allowed": true,
+      "has_alpha_channel": false,
+      "pixel_size": [
+        1060,
+        1304
+      ],
+      "approval_status": "fixed_by_user",
+      "source_note": "High-resolution NutriSecret Oil of Oregano Supplement Facts panel (牛至油成分表.png)."
+    }
+  ],
+  "active_model_reference_files": [
+    "assets/product/pouch-views.jpg",
+    "assets/product/pouch-scale.jpg",
+    "assets/product/softgels-handheld.jpg",
+    "assets/product/landing-page-phone.jpg",
+    "assets/product/supplement-facts.jpg"
+  ],
+  "reference_input_policy": {
+    "target_product_references_require_true_transparency": false,
+    "allowed_files_only": true,
+    "archival_files_allowed_as_model_input": false,
+    "additional_product_view_policy": "Use only registered references (pouch_views, pouch_scale, softgels_handheld, phone_page, supplement_facts). Any pouch shot sends pouch_views + pouch_scale together (and optionally softgels_handheld when pouring/holding 2 amber softgels in close-up). Pure softgel swallowing shots with no competitor packaging are kept from source without regeneration.",
+    "source_video_edit_allows_original_competitor": true
+  },
+  "reference_views": {
+    "pouch_views": "assets/product/pouch-views.jpg",
+    "pouch_scale": "assets/product/pouch-scale.jpg",
+    "softgels_handheld": "assets/product/softgels-handheld.jpg",
+    "phone_page": "assets/product/landing-page-phone.jpg",
+    "supplement_facts": "assets/product/supplement-facts.jpg"
+  },
+  "analysis_default_reference_views": [
+    "pouch_views",
+    "pouch_scale"
+  ],
+  "reference_selection_policy": {
+    "policy": "Stand-up pouch -> pouch_views + pouch_scale; close-up pouring/holding 2 amber softgels with pouch -> pouch_views + pouch_scale + softgels_handheld; phone shopping page -> phone_page; pure softgel ingestion without competitor pouch -> keep original shot.",
+    "analysis": [
+      "pouch_views",
+      "pouch_scale"
+    ],
+    "default": [
+      "pouch_views",
+      "pouch_scale"
+    ]
+  },
+  "facts": {
+    "flavor": "Unflavored Softgels",
+    "units_per_box": 300,
+    "servings_per_container": 150,
+    "serving_size": "2 Softgels",
+    "serving_claim_printed": "4-IN-1 BOTANICAL FORMULA; 8,500 mg EQUIVALENT** PER SERVING; 300 SOFTGELS; DIETARY SUPPLEMENT; IMMUNE SUPPORT*; DIGESTIVE SUPPORT*; ANTIOXIDANT SUPPORT*; DAILY WELLNESS*; NON-GMO INGREDIENTS; GLUTEN FREE; THIRD-PARTY TESTED; GMP CERTIFIED FACILITY",
+    "ingredients_printed_front": [
+      "Oil of Oregano",
+      "Oregano Oil",
+      "Carvacrol",
+      "Black Seed Oil",
+      "Ethiopian Black Seed Oil",
+      "Thymoquinone",
+      "Olive Leaf",
+      "Olive Leaf Extract",
+      "Oleuropein",
+      "Ginger",
+      "Ginger Extract",
+      "Gingerols",
+      "Extra Virgin Olive Oil"
+    ],
+    "ingredients_all_legal": [
+      "Oil of Oregano (Origanum minutiflorum) (leaf) 20:1 extract 300 mg (min 165 mg Carvacrol)",
+      "Black Seed Oil (Nigella sativa) (seed) 200 mg (min 2% Thymoquinone)",
+      "Olive Leaf Extract (Olea europaea) (leaf) 10:1 extract 250 mg (min 2% Oleuropein)",
+      "Ginger Extract (Zingiber officinale) (rhizome) 10:1 extract 200 mg (min 5% Total Gingerols)",
+      "Extra Virgin Olive Oil",
+      "Bovine Gelatin",
+      "Vegetable Glycerin",
+      "Purified Water"
+    ],
+    "dosage": "Adults take two (2) softgels daily, preferably with a meal.",
+    "promo_preserved": [
+      "70% OFF",
+      "30-DAY MONEY-BACK GUARANTEE",
+      "LINK BELOW"
+    ]
+  },
+  "competitors": {
+    "known": [
+      {
+        "brand": "Resilia",
+        "product": "Oil of Oregano with Black Seed Oil (60 Softgels)",
+        "look": "white stand-up resealable pouch with olive-green bottom wave, green oregano leaves, black seeds, golden softgels and RESILIA OIL OF OREGANO printed on front",
+        "hard_cases": [
+          "blurred pouch edge peeking into foreground of reaction shots",
+          "pouch held inside a phone video-call screen",
+          "back of pouch briefly shown while flipping/inspecting in kitchen",
+          "promo stickers (70% OFF, LINK BELOW) overlaid on outro product hero shots",
+          "generic old vitamin/supplement bottles in early frustration scenes (NOT Resilia — must KEEP)"
+        ]
+      }
+    ],
+    "screen_anchor_images": []
+  }
+}
