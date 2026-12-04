@@ -1,6 +1,6 @@
 ---
 name: 电视剧-resilia牛至油换NutriSecret牛至油
-description: 电视剧-resilia牛至油换NutriSecret牛至油（原 Oil of Oregano-drama-swap，Antigravity 原生看听版，默认零外部 Gemini 调用）：将竞品牛至油/黑种草籽油（如 Resilia）竖屏戏剧短视频广告换成 NutriSecret® Oil of Oregano（4合1软胶囊，300 Softgels，8,500 mg Equivalent）成片。完整沿用 lymphloop-drama-swap 工作链路；全链路（首生与穿帮补做）统一走 100x 渠道 `100x-seedance-2.0`（`standard` / `720P` / `9:16`），不再使用 `minimax-h3`；因竞品与我方同为自立袋+软胶囊形态，首生与穿帮补做均默认采用原视频参考生（`--mode reference`，严禁改走人物卡兜底，保留原片人物样貌、机位、光影与音色）；未改词替换段默认保留原片无损人声音轨，仅改词句做局部音频嫁接，彻底杜绝生成对话重叠与杂音；保留重合成分（含 Carvacrol、Oregano Oil、Ethiopian Black Seed Oil）与常规促销/贴纸话术（70% OFF、30-DAY MONEY-BACK GUARANTEE、LINK BELOW），4 音节精准替换品牌名 Resilia → NutriSecret；纯吞服金琥珀软胶囊且无竞品包装镜头直接保留原片；自立袋镜头严格挂无手正反面拼接图 + 实拍真手持袋比例图，并逐镜以镜头内人脸/手掌/实物作偏小巧袋身尺寸锚点；字幕嫁接 `oil-of-oregano-song-swap` 像素级原样补字幕方案（自动像素拟合原片字体/字号/描边/阴影/逐词高亮色块与精准位置，按改词后文本重画，无原字幕镜头不画）；漂浮水印默认盖 `NUTRISECRET`。触发词：电视剧-resilia牛至油换NutriSecret牛至油、Oil of Oregano-drama-swap、Resilia 牛至油戏剧换品、牛至油电视剧换品。
+description: 电视剧-resilia牛至油换NutriSecret牛至油（原 Oil of Oregano-drama-swap，Antigravity 原生看听版，默认零外部 Gemini 调用）：将竞品牛至油/黑种草籽油（如 Resilia）竖屏戏剧短视频广告换成 NutriSecret® Oil of Oregano（4合1软胶囊，300 Softgels，8,500 mg Equivalent）成片。完整沿用 lymphloop-drama-swap 工作链路；全链路（首生与穿帮补做）统一走 100x 渠道 `100x-seedance-2.0`（`standard` / `720P` / `9:16`），不再使用 `minimax-h3`；因竞品与我方同为自立袋+软胶囊形态，首生与穿帮补做均默认采用原视频参考生（`--mode reference`，严禁改走人物卡兜底，保留原片人物样貌、机位、光影与音色）；未改词替换段默认保留原片无损人声音轨，仅改词句做局部音频嫁接，彻底杜绝生成对话重叠与杂音；保留重合成分（含 Carvacrol、Oregano Oil、Ethiopian Black Seed Oil）与常规促销/贴纸话术（70% OFF、30-DAY MONEY-BACK GUARANTEE、LINK BELOW），4 音节精准替换品牌名 Resilia → NutriSecret；纯吞服金琥珀软胶囊且无竞品包装镜头直接保留原片；自立袋镜头严格挂无手正反面拼接图 + 实拍真手持袋比例图，并逐镜以镜头内人脸/手掌/实物作偏小巧袋身尺寸锚点；字幕嫁接 `oil-of-oregano-song-swap` 像素级原样补字幕方案（自动像素拟合原片字体/字号/描边/阴影/逐词高亮色块与精准位置，按改词后文本重画，无原字幕镜头不画）；漂浮水印默认盖 `NUTRISECRET`；每批任务终审后必须交付单页三栏 Range HTTP 批量审片看板（`compare_board.py --runs ... --serve`，无首页跳转，左侧批量视频导览 + 顶部实时词级改词对照条 + 右侧跟随播放自动跳转与逐段意见输入框 + 一键复制全部意见）。触发词：电视剧-resilia牛至油换NutriSecret牛至油、Oil of Oregano-drama-swap、Resilia 牛至油戏剧换品、牛至油电视剧换品。
 ---
 
 # 电视剧-resilia牛至油换NutriSecret牛至油（Antigravity 原生看听 + 全链路 100x Seedance 2.0 原视频参考生版）
@@ -45,6 +45,9 @@ description: 电视剧-resilia牛至油换NutriSecret牛至油（原 Oil of Oreg
    - **剂型与服用量零冲突**：`two softgels every morning` 及纯吞服金琥珀软胶囊（无竞品包装入镜）镜头**直接原片保留，不重生成**。
    - **促销与贴纸原样保留**：`70% OFF`、`30-DAY MONEY-BACK GUARANTEE`、`LINK BELOW` 等促销口播与视觉贴纸**原样保留**（若参考片去贴纸重生成了干净产品镜，后期按原样复刻补回贴纸）。
    - **漂浮水印**：如原片出现漂浮水印，默认盖白色 **`NUTRISECRET`**（无水印则 `watermark none`）。
+5. **单页三栏批量审片看板交付铁律（每批必出，禁止首页跳转）**：
+   - 凡单条或批量任务跑完终审，**必须**通过 `scripts/compare_board.py --runs RUN1 RUN2 ... --serve --port <可用端口>`（单条用 `--run RUN --serve`）交付**统一单页三栏 Range HTTP 对比看板**，严禁退回“首页链接列表再点进子页”的旧版跳转格式。
+   - 看板强制具备四大固定区块与交互：① **左侧栏**竖排批量视频导览（显示编号/ID/时长/替换段数/改词数/代表片或复用标/已填意见角标，点击无刷新切换）；② **顶部中栏**实时改词对照条（随播放与跳转自动同步当前段词级改词高亮，无需滑动即可直看改词，无改词段提供本片改词段快捷直达按钮）；③ **中部主区**原片 vs 成片双播 + 时间轴 + 自动居中段芯片；④ **右侧栏**替换段卡片随播放自动高亮居中跳转 + 每段独立意见输入框与「▶ 播」按钮 + 自动持久化至 `localStorage` 和 `board_feedback.json`（`/api/feedback`）+ 顶部「一键复制全部修改意见」。
 
 ---
 
@@ -59,4 +62,5 @@ description: 电视剧-resilia牛至油换NutriSecret牛至油（原 Oil of Oreg
 | 7–7b | `scenes.py RUN` → `plan` → `swap_design.py observe` → `decide` | 切 `<15s` 段并自动吸附边界防闪回；规则表映射自立袋正反面与倒软胶囊动作 |
 | 8–9 | `generate --refs-only` → 填五段式 + 镜内人脸/手掌 `大小参照：` → `generate --prepare-only --mute ...` → `x100_gen.py` | 仅对改品牌词句消音并听审上传片；统一提交至 **`100x-seedance-2.0`（`standard` / `720P` / `9:16`）** |
 | 10–10c | `read_file` 原声视听直看直听 `.mp4` → `select --audit` → 穿帮走 `shot_regen.py --mode reference` 原视频参考补做 | 未改词段自动挂原片音轨（`--sound source`），改词段仅局部嫁接改词句（`--sound graft`）；严禁人物卡兜底与 `minimax-h3` |
-| 11–12 | `finish.py --run RUN` → 审闪回与产品帧板 → `flashback-review --clean` & `product-review --clean` → `finish.py --from board` | 裁定格 → `caption_render.py` 像素级原样补改词字幕 → 回剪 → 听写门禁 → Range HTTP 看板交付 |
+| 11–12 | `finish.py --run RUN` → 审闪回与产品帧板 → `flashback-review --clean` & `product-review --clean` → `finish.py --from board` | 裁定格 → `caption_render.py` 像素级原样补改词字幕 → 回剪 → 听写门禁 → 生成单片 `board_data.json` 与 `对比看板` |
+| 13 | `compare_board.py --runs RUN1 RUN2 ... --serve --port <空闲端口>`（单条用 `--run RUN --serve`） | **每批必跑**：后台常驻启动单页三栏 Range HTTP 审片看板（左侧批量视频列表 + 顶部实时改词对照 + 右侧自动跟随替换段与意见输入框 + 一键复制全部意见），连同全部成片路径一并交付 |

@@ -153,13 +153,17 @@ OUT/master.mp4 (+ .timeline.json, .verification.json, .brand.json)
    ```
    完成后重跑 `finish.py --run RUN --from board` 产出对比看板。
 
-### 13. 启动内置 Range HTTP 看板服务
-避免 `file://` 下中文路径和视频拖拽受限，直接启动内置服务预览与交付：
+### 13. 启动内置单页三栏 Range HTTP 审片看板（每批必出）
+避免 `file://` 下中文路径和视频拖拽受限，每条或每批任务完成终审后**必须**启动内置单页三栏看板服务（禁止首页跳转链接列表）：
 ```bash
+# 单条视频：
 "$PY" scripts/compare_board.py --run RUN --serve --port 8765
-# 多条片汇总导航页：
-"$PY" scripts/compare_board.py --runs RUN1 RUN2 --serve --port 8765
+# 多条批量视频（统一单页三栏：左侧竖排视频切换 + 顶部实时词级改词对照条 + 右侧跟随播放自动跳转与逐段意见输入框 + 一键复制全部意见）：
+"$PY" scripts/compare_board.py --runs RUN1 RUN2 ... --serve --port 8765
 ```
+- 打开 `http://127.0.0.1:<port>/` 直接进入单页三栏审片界面，左侧点击切换整批全部视频，无需页面跳转；
+- 顶部中栏实时跟随当前播放替换段显示词级改词对照（原词红删线 → 新词绿底高亮），原片/无改词段直接提供本片改词段一键直达按钮；
+- 右侧替换段卡片随播放自动高亮居中滚动，每段内置意见输入框并自动持久化到 `localStorage` 与 `board_feedback.json`（`/api/feedback`），点顶部「一键复制全部修改意见」即可按 `视频ID（G##：意见）` 格式汇总发回返修。
 
 ### 附：局部文字定点修复（`region_inpaint.py`）
 仅用于原片画面残留字幕/淡水印，或生成段道具上的旧品牌印刷字（`:ink`）与残留紫框字幕（`:purple`）：

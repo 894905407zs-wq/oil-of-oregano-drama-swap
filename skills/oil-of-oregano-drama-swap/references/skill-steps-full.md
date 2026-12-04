@@ -28,7 +28,7 @@
 | 11b | `brand` | 按成片时间轴逐块修补原水印并覆盖白色不透明 `LYMPHLOOP`（每处固定一框一读向，按块缓存在 `brand-atoms/`，无水印自动跳过） |
 | 12 | `final-screen` → `flashback-review` & `product-review` | 增量只查改动块与上次未结问题块（`--full` 查全片）：复扫水印（`watermark_left == []`）、口播听写（`speech_left == []`）、输出**闪回帧板**（接缝/拼接点/≤0.5s 碎镜）与**产品原尺寸帧板**（纸盒段每秒 3 帧）；Agent 逐张 `read_file` 看完并执行 `flashback-review --clean` 与 `product-review --clean` |
 
-**一键收尾**：`finish.py --run RUN` 自动串行跑 `retrim → captions → recut → brand → final-screen → compare_board`（支持 `--from <步>` 断点续跑）。若尚未完成 `flashback-review` / `product-review` 或记录了未修穿帮，`finish.py` 会停在 `NEEDS_AGENT_REVIEW`，核完或修完后 `finish.py --from board` 出看板并启动 `compare_board.py --serve` 交付。
+**一键收尾与单页三栏看板交付**：`finish.py --run RUN` 自动串行跑 `retrim → captions → recut → brand → final-screen → compare_board`（支持 `--from <步>` 断点续跑）。若尚未完成 `flashback-review` / `product-review` 或记录了未修穿帮，`finish.py` 会停在 `NEEDS_AGENT_REVIEW`，核完或修完后 `finish.py --from board` 出看板；每一批全部视频完成后，**必须**启动 `compare_board.py --runs RUN1 RUN2 ... --serve --port <空闲端口>`（单条用 `--run RUN --serve`）交付单页三栏批量审片看板（左侧批量视频列表无刷新切换 + 顶部实时词级改词对照 + 右侧自动跟随替换段与意见输入框 + 一键复制全部意见）。
 
 ---
 

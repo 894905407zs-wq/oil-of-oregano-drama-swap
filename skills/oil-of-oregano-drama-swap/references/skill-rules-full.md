@@ -61,4 +61,4 @@
 ## 并行与交付
 
 - **并行提速**：一条视频独立一个 RUN；单条内第 2 / 4 / 5 步可同时后台跑，`plan` 后立即后台 `generate --refs-only`（LaMa 带跨 RUN 缓存），`generate` / `round submit` / `review` / `captions` 均自动多线程并行；同素材批次用 `swap.py reuse` 零费用复用代表片结果。
-- **交付清单**：`OUT/master.mp4` + `master.mp4.timeline.json` + `master.mp4.verification.json` + `OUT/对比看板/index.html`（内置 Range HTTP 服务 `compare_board.py --run RUN --serve --port 8765`）+ 完整交付汇报（换段明细、新旧时间码、总积分/费用、终检结论、已知瑕疵）。
+- **交付清单**：`OUT/master.mp4` + `master.mp4.timeline.json` + `master.mp4.verification.json` + `OUT/对比看板/{index.html,board_data.json}` + **单页三栏 Range HTTP 审片看板**（单条 `compare_board.py --run RUN --serve`，批量必跑 `compare_board.py --runs RUN1 RUN2 ... --serve`，禁止首页跳转页，固定包含左侧视频列表、顶部实时改词对照、右侧跟随跳转与逐段意见输入框）+ 完整交付汇报（换段明细、新旧时间码、总积分/费用、终检结论、已知瑕疵）。

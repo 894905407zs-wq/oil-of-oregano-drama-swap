@@ -125,4 +125,5 @@
 - **杜绝竞品闪回**：`plan` 自动将段边界向外吸附到逐帧切点并合并 ≤0.5 秒碎镜头；`final-screen` 对接缝、拼接点与 ≤0.5 秒碎镜头输出闪回帧板，Agent 逐张 `read_file` 看完后 `swap.py flashback-review --clean`。
 - **纸盒量尺 + 产品帧板双关**：`select` 自动跑 `carton_check.py`（正面高:宽 ≤ 1.65，外形长:短 ≤ 2.3，不竖立露窄侧面）；`final-screen` 输出产品原尺寸帧板，Agent 逐张 `read_file` 看完后 `swap.py product-review --clean`。两项复核均完成才允许 `finish.py` 出看板交付。
 - **跨 RUN 共用结果**：同母版改版片在代表片完成终检后跑 `swap.py reuse --from 代表片RUN`，零生成费复用代表片选片；代表片若后续修改（`retrim` / 补做），对共用片重跑 `reuse` + `finish` 同步。
+- **单页三栏批量审片看板必交付**：每一批（或多条）任务跑完终审后，**必须**用 `compare_board.py --runs RUN1 RUN2 ... --serve --port <空闲端口>`（单条用 `--run RUN --serve`）产出并启动统一单页三栏对比看板（严禁首页跳转页）：左侧竖排批量视频导览无刷新切换、顶部中栏随替换段自动同步词级改词对照、右侧替换段自动跟随播放并内置逐段意见输入框与「一键复制全部意见」（同时持久化至本地 `board_feedback.json`）。
 - **听写静音幻听过滤**：所有听写统一过滤 `no_speech ≥ 0.4` 且 `avg_logprob ≤ -0.8` 的 Whisper 静音幻听句；`plan/words/G##.json` 绑定 `G##.range.json`，切段范围变化时自动重听。
