@@ -17,6 +17,7 @@
 | `scripts/compare_board.py` | 交付单页三栏对比看板生成与内置 Range HTTP 审片服务（`--serve`，支持多片 `--runs` 同页左侧切换、顶部实时改词对照、右侧自动跟随与意见输入框 `/api/feedback`） |
 | `scripts/oscompat.py` | 跨平台系统抽象：文件锁（POSIX `flock` / Win32 `LockFileEx`）、后台进程、系统字体、`.exe` 查找、Windows 自动 UTF-8 |
 | `scripts/vision_scan.py` | 跨平台识别统一入口：macOS 调用编译好的 Apple Vision Swift 扫描器，Windows/Linux 自动用 RapidOCR + OpenCV YuNet |
+| `scripts/gpu_env.py` | 本地模型跑在哪：Linux/Windows 上有 NVIDIA 显卡时 LaMa、RapidOCR、Whisper 走 CUDA，否则走 CPU；macOS 行为不变。直接运行可查看本机状态，`--install` 在 Linux Worker 上把 onnxruntime 换成 GPU 版，`--bench` 测 LaMa 每帧耗时 |
 
 ## 媒体处理、识别与质检脚本
 

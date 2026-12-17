@@ -60,7 +60,8 @@ def load_model(name=None):
         if name not in _MODELS:
             try: from faster_whisper import WhisperModel
             except ImportError: sys.exit('words.py needs faster-whisper: "$SKILL/.venv/bin/python" -m pip install faster-whisper')
-            _MODELS[name] = WhisperModel(name, device='cpu', compute_type='int8', num_workers=4)
+            import gpu_env
+            _MODELS[name] = gpu_env.whisper_model(name, num_workers=4)   # int8 on CPU as before; float16 on an NVIDIA card
             _MODELS[name]._lymphloop_name = name
         return _MODELS[name]
 

@@ -109,7 +109,15 @@ def reader():
         params = {'Global.log_level': 'error', 'Det.use_dilation': False, 'Det.unclip_ratio': 1.3}
         threads = os.environ.get('LYMPHLOOP_OCR_THREADS', '').strip()
         if threads.isdigit() and int(threads) > 0: params['EngineConfig.onnxruntime.intra_op_num_threads'] = int(threads)
+        import gpu_env
+        if gpu_env.ort_cuda():   # NVIDIA card on the cloud worker; RapidOCR itself falls back to CPU if CUDA does not start
+            params['EngineConfig.onnxruntime.use_cuda'] = True
+            for k, v in gpu_env.cuda_options().items(): params[f'EngineConfig.onnxruntime.cuda_ep_cfg.{k}'] = v
+            gpu_env.note('RapidOCR', f'NVIDIA card {gpu_env.device_id()} requested')
+        elif gpu_env.wanted():
+            gpu_env.note('RapidOCR', 'CPU: this venv has no usable onnxruntime-gpu (scripts/gpu_env.py)')
         _ocr = RapidOCR(params=params)
+        if gpu_env.ort_cuda(): _ocr = gpu_env.Serialized(_ocr)   # one thread at a time on the card (see gpu_env.OneAtATime)
     return _ocr
 
 

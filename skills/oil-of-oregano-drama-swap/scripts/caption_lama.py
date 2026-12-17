@@ -69,8 +69,10 @@ def session():
         with _session_lock:
             if _session is None:
                 import onnxruntime as ort
+                import gpu_env
                 opts = ort.SessionOptions(); opts.log_severity_level = 3; opts.intra_op_num_threads = THREADS
-                _session = ort.InferenceSession(str(model_path()), opts, providers=['CPUExecutionProvider'])
+                # CPU on a Mac as before; the NVIDIA card on a Linux / Windows worker that has one (gpu_env.py)
+                _session = gpu_env.ort_session(model_path(), opts, 'LaMa')
     return _session
 
 

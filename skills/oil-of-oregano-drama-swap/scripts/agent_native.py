@@ -79,14 +79,17 @@ def _whisper():
             if _WHISPER_MODEL is None:
                 from faster_whisper import WhisperModel
                 model_name = os.environ.get('LYMPHLOOP_WHISPER_MODEL', 'small')
-                pref_dev = os.environ.get('LYMPHLOOP_WHISPER_DEVICE', 'mps' if sys.platform == 'darwin' else 'cpu').strip().lower()
+                pref_dev = os.environ.get('LYMPHLOOP_WHISPER_DEVICE', 'mps' if sys.platform == 'darwin' else 'auto').strip().lower()
                 if pref_dev == 'mps':
                     try:
                         _WHISPER_MODEL = WhisperModel(model_name, device='mps', compute_type='float16')
                     except Exception:
                         _WHISPER_MODEL = WhisperModel(model_name, device='cpu', compute_type='int8')
-                else:
+                elif pref_dev == 'cpu':
                     _WHISPER_MODEL = WhisperModel(model_name, device='cpu', compute_type='int8')
+                else:
+                    import gpu_env
+                    _WHISPER_MODEL = gpu_env.whisper_model(model_name)   # NVIDIA card when there is one, else CPU int8
     return _WHISPER_MODEL
 
 

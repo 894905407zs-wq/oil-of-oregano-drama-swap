@@ -3,5 +3,8 @@ opencv-python-headless==5.0.0.93
 Pillow==12.3.0
 faster-whisper==1.2.1
 onnxruntime==1.31.1
+# NVIDIA card (Linux cloud worker): after installing this file, run once per venv
+#   .venv/bin/python scripts/gpu_env.py --install
+# It swaps onnxruntime for the same version of onnxruntime-gpu with its CUDA / cuDNN wheels; see scripts/gpu_env.py.
 # Text recognition where macOS Vision is not available (Windows, Linux); see scripts/vision_scan.py
 rapidocr==3.10.0 ; sys_platform != "darwin"
